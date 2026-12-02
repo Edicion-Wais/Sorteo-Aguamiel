@@ -111,7 +111,7 @@ input.err{border-color:#C0453A}
 footer{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--navy-deep);padding:26px 16px 30px;margin-top:34px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#B9BCD0}
 footer a{display:block;transition:opacity .2s}
 footer a:hover{opacity:.75}
-footer img{display:block;height:30px;width:auto}
+footer img{display:block;height:86px;width:auto}
 </style>
 </head>
 <body>
@@ -140,7 +140,6 @@ footer img{display:block;height:30px;width:auto}
       </div>
       <label><span>Teléfono</span><input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="0414 123 4567" required></label>
       <label><span>Correo electrónico</span><input name="correo" type="email" inputmode="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required></label>
-      <label class="consent"><input type="checkbox" id="ok" required> Acepto que Aguamiel use estos datos para contactarme sobre el sorteo.</label>
       <button class="btn" type="submit" id="btn">Quiero participar</button>
       <p class="msg" id="msg" role="alert"></p>
     </form>
@@ -182,7 +181,7 @@ footer img{display:block;height:30px;width:auto}
   </div>
 </section>
 
-<footer><span>Diseñado por</span><a id="wise" href="#" target="_blank" rel="noopener" aria-label="Instagram de Wais Digital"><img src="wais.webp" alt="Wais"></a></footer>
+<footer><span>Diseñado por</span><a id="wise" href="#" target="_blank" rel="noopener" aria-label="Instagram de Wais Digital"><img src="wais.webp" alt="Wais, marketing inteligente"></a></footer>
 
 <iframe name="gf" style="display:none" title="envío"></iframe>
 
@@ -218,7 +217,6 @@ f.addEventListener('submit', e => {
     el.classList.toggle('err', wrong); if (wrong && !bad) bad = el;
   }
   if (bad) { msg.textContent = 'Revisa los campos marcados.'; bad.focus(); return; }
-  if (!$('ok').checked) { msg.textContent = 'Debes aceptar el uso de tus datos para participar.'; return; }
   btn.disabled = true; btn.textContent = 'Enviando…';
   if (CONFIG.FORM_ID) {
     const g = document.createElement('form');
