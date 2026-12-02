@@ -184,6 +184,7 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
       </div>
       <label><span>Teléfono</span><input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="0414 123 4567" required></label>
       <label><span>Correo electrónico</span><input name="correo" type="email" inputmode="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required></label>
+      <label><span>¿De dónde nos visitas?</span><input name="ciudad" autocomplete="address-level2" placeholder="Ciudad o estado" required></label>
       <button class="btn" type="submit" id="btn">Quiero participar</button>
       <p class="msg" id="msg" role="alert"></p>
     </form>
@@ -231,8 +232,8 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
 <script>
 /* =================== CONFIGURACIÓN =================== */
 const CONFIG = {
-  FORM_ID: "",                                   // ID del Google Form (entre /d/e/ y /viewform)
-  ENTRY: { nombre: "", apellido: "", telefono: "", correo: "" }, // entry.XXXXX del enlace prellenado
+  FORM_ID: "1FAIpQLSeOs8v529vV1lYPl-lePIFLhh6qnZGBVatKdOPNO4EvcKm61Q",                                   // ID del Google Form (entre /d/e/ y /viewform)
+  ENTRY: { nombre: "entry.816224733", telefono: "entry.411879700", correo: "entry.14543412", ciudad: "entry.1667148342" },
   POST_URL: "",                                  // publicación del sorteo
   AGUAMIEL_URL: "https://www.instagram.com/glamping.aguamiel/",
   WISE_URL: "https://www.instagram.com/"         // Instagram de Wais Digital
@@ -280,7 +281,9 @@ f.addEventListener('submit', e => {
     const g = document.createElement('form');
     g.method = 'POST'; g.target = 'gf';
     g.action = 'https://docs.google.com/forms/d/e/' + CONFIG.FORM_ID + '/formResponse';
-    for (const k in CONFIG.ENTRY) { const i = document.createElement('input'); i.type='hidden'; i.name=CONFIG.ENTRY[k]; i.value=f.elements[k].value.trim(); g.appendChild(i); }
+    const val = k => f.elements[k].value.trim();
+    const data = { nombre: val('nombre') + ' ' + val('apellido'), telefono: val('telefono'), correo: val('correo'), ciudad: val('ciudad') };
+    for (const k in CONFIG.ENTRY) { const i = document.createElement('input'); i.type='hidden'; i.name=CONFIG.ENTRY[k]; i.value=data[k]; g.appendChild(i); }
     document.body.appendChild(g); g.submit(); g.remove();
   }
   setTimeout(() => { $('card').classList.add('sent'); $('ig').scrollIntoView({behavior:'smooth', block:'start'}); }, 900);
