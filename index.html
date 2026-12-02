@@ -73,29 +73,29 @@ img{display:block;max-width:100%}
 
 /* ---------- REGISTRO ---------- */
 .reg{background:var(--night);padding:8px 16px 0}
-.card{max-width:500px;margin:0 auto;background:var(--navy);color:var(--cream);border:1px solid rgba(249,184,71,.28);border-radius:24px;padding:32px 22px 26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
-.card .step{color:var(--gold)}
+.card{max-width:500px;margin:0 auto;background:#FAEEDA;color:#263266;border-radius:24px;padding:32px 22px 26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.card .step{color:var(--gold-deep)}
 .step{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:6px}
 .card header{text-align:center}
 .card h2{font-size:32px;line-height:1.12}
-.card p.lead{color:#C9CCDD;font-size:14.5px;margin:8px auto 22px;max-width:34ch}
+.card p.lead{color:#5A5F78;font-size:14.5px;margin:8px auto 22px;max-width:34ch}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media (max-width:420px){.row{grid-template-columns:1fr}}
 label{display:block;margin-bottom:14px}
 label span{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:6px}
-input{width:100%;font:inherit;font-size:16px;color:var(--cream);background:rgba(255,255,255,.06);border:1px solid rgba(250,238,218,.22);border-radius:12px;padding:13px 14px;outline:none;transition:border-color .2s,box-shadow .2s}
-input::placeholder{color:#AEB3CC;opacity:1}
+input{width:100%;font:inherit;font-size:16px;color:#263266;background:#FFFFFF;border:1px solid #E6D6BA;border-radius:12px;padding:13px 14px;outline:none;transition:border-color .2s,box-shadow .2s}
+input::placeholder{color:#8F93A8;opacity:1}
 input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(249,184,71,.3)}
 input.err{border-color:#C0453A}
 .btn{display:block;width:100%;font:inherit;font-weight:600;font-size:14px;letter-spacing:.18em;text-transform:uppercase;border:0;border-radius:999px;padding:17px;cursor:pointer;background:var(--navy);color:var(--cream);text-align:center;text-decoration:none;margin-top:6px;transition:transform .15s,filter .2s}
 .btn:hover{filter:brightness(1.15)}
 .btn:active{transform:scale(.98)}
 .btn[disabled]{opacity:.6;cursor:wait}
-.card .btn{background:var(--gold);color:#263266}
-.msg{font-size:13px;color:#FF9C8F;text-align:center;min-height:18px;margin-top:10px}
+.card .btn{background:var(--navy);color:var(--cream)}
+.msg{font-size:13px;color:#C0453A;text-align:center;min-height:18px;margin-top:10px}
 .done{display:none;text-align:center;padding:6px 0}
 .done .check{width:56px;height:56px;border-radius:50%;background:var(--gold);color:#263266;display:grid;place-items:center;margin:0 auto 12px;font-size:26px}
-.done p{color:#C9CCDD;margin:10px auto 0;max-width:34ch;font-size:14.5px}
+.done p{color:#5A5F78;margin:10px auto 0;max-width:34ch;font-size:14.5px}
 .card.sent form{display:none}
 .card.sent .done{display:block}
 
@@ -105,13 +105,14 @@ input.err{border-color:#C0453A}
 .ia::after{content:"";position:absolute;left:50%;top:.2em;width:.048em;height:.13em;background:currentColor;border-radius:.03em;transform:translateX(-20%) rotate(48deg);transform-origin:50% 100%}
 
 /* ---------- INSTAGRAM ---------- */
-.ig{background:var(--night);padding:24px 16px 0}
-.ig-box{max-width:500px;margin:0 auto;background:var(--cream);color:var(--navy);border-radius:24px;padding:32px 22px 24px;text-align:center;position:relative;overflow:hidden}
-.ig-box::before{content:"";position:absolute;right:-90px;top:-90px;width:240px;height:240px;border-radius:50%;border:1px solid rgba(184,134,59,.3);box-shadow:0 0 0 28px rgba(184,134,59,.06),0 0 0 56px rgba(184,134,59,.04)}
-.ig-box .step{color:var(--gold-deep)}
+.reg{padding-bottom:64px}
+.ig{background:#FAEEDA;padding:48px 16px 0}
+.ig-box{max-width:500px;margin:0 auto;background:var(--navy);color:var(--cream);box-shadow:0 24px 50px -26px rgba(38,50,102,.6);border-radius:24px;padding:32px 22px 24px;text-align:center;position:relative;overflow:hidden}
+.ig-box::before{content:"";position:absolute;right:-90px;top:-90px;width:240px;height:240px;border-radius:50%;border:1px solid rgba(249,184,71,.25);box-shadow:0 0 0 28px rgba(249,184,71,.05),0 0 0 56px rgba(249,184,71,.035)}
+.ig-box .step{color:var(--gold)}
 .ig-box h2{font-size:clamp(30px,7.6vw,38px);line-height:1.08}
-.ig-box h2 em{font-style:normal;color:var(--gold-deep)}
-.ig-box p{color:#5A5F78;font-size:14.5px;margin:10px auto 20px;max-width:34ch}
+.ig-box h2 em{font-style:normal;color:var(--gold)}
+.ig-box p{color:#D7DAEA;font-size:14.5px;margin:10px auto 20px;max-width:34ch}
 .btn-gold{background:var(--gold);color:#263266;display:flex;align-items:center;justify-content:center;gap:10px;animation:pulse 2.4s ease-in-out infinite}
 .btn-gold svg{width:20px;height:20px}
 @keyframes pulse{0%,100%{box-shadow:0 10px 26px -10px rgba(249,184,71,.7),0 0 0 0 rgba(249,184,71,.45)}50%{box-shadow:0 10px 26px -10px rgba(249,184,71,.7),0 0 0 10px rgba(249,184,71,0)}}
@@ -131,11 +132,11 @@ input.err{border-color:#C0453A}
 .post-foot .more{color:#737373;margin-top:4px}
 
 /* ---------- FOOTER ---------- */
-footer{display:flex;flex-direction:column;align-items:center;gap:12px;background:var(--night);padding:44px 16px calc(40px + env(safe-area-inset-bottom));font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#B9BCD0}
+footer{display:flex;flex-direction:column;align-items:center;gap:12px;background:#FAEEDA;padding:44px 16px calc(40px + env(safe-area-inset-bottom));font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5A5F78}
 footer a{display:block;transition:opacity .2s}
 footer a:hover{opacity:.75}
 footer img{height:26px;width:auto;opacity:.92}
-footer::before{content:"";width:40px;height:1px;background:var(--gold);opacity:.6;margin-bottom:8px}
+footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opacity:.6;margin-bottom:8px}
 
 @media (prefers-reduced-motion:reduce){
   .hero .bg img{animation:none;filter:none;transform:none}
@@ -224,7 +225,7 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold);opacity:.
   </div>
 </section>
 
-<footer><span>Diseñado por</span><a id="wise" href="#" target="_blank" rel="noopener" aria-label="Instagram de Wais Digital"><img src="wais.webp" alt="Wais"></a></footer>
+<footer><span>Diseñado por</span><a id="wise" href="#" target="_blank" rel="noopener" aria-label="Instagram de Wais Digital"><img src="wais-navy.webp" alt="Wais"></a></footer>
 
 <iframe name="gf" style="display:none" title="envío"></iframe>
 
