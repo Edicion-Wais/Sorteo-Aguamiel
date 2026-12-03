@@ -137,6 +137,7 @@ input.err{border-color:#C0453A}
 .how li::before{content:counter(s);position:absolute;left:0;top:0;width:25px;height:25px;border-radius:50%;background:var(--gold);color:#263266;font-size:12.5px;font-weight:700;display:grid;place-items:center}
 .acc{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .acc a{font-size:13px;font-weight:600;color:var(--gold);border:1px solid rgba(249,184,71,.45);border-radius:999px;padding:5px 11px;text-decoration:none}
+.ig-box .note+.note{margin-top:-8px}
 .ig-box .note{text-align:left;font-size:12.5px;line-height:1.55;color:#B9BDD6;border-top:1px dashed rgba(250,238,218,.22);padding-top:12px;margin:2px 0 20px;max-width:none}
 footer{display:flex;flex-direction:column;align-items:center;gap:12px;background:#FAEEDA;padding:44px 16px calc(40px + env(safe-area-inset-bottom));font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5A5F78}
 footer a{display:block;transition:opacity .2s}
@@ -169,6 +170,7 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
 <section class="tease" id="descubre">
   <p class="kicker rv">Algo especial te espera</p>
   <h2 class="display rv d1">¡Gana un hospedaje <em>todo incluido</em> para 2 personas!</h2>
+  <p class="rv d2">2 noches con traslados desde Caracas.</p>
   <div class="window" id="window">
     <img class="on" src="domo.webp" alt="Interior de un domo con jacuzzi y cama">
     <img src="s5.webp" alt="Piscina del Hotel y Club de Montaña Aguamiel" loading="lazy">
@@ -194,6 +196,7 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
       <label><span>Teléfono</span><input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="0414 123 4567" required></label>
       <label><span>Correo electrónico</span><input name="correo" type="email" inputmode="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required></label>
       <label><span>¿De dónde nos visitas?</span><input name="ciudad" autocomplete="address-level2" placeholder="Ciudad o estado" required></label>
+      <label><span>Tu usuario de Instagram</span><input name="instagram" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="@tuusuario" required></label>
       <button class="btn" type="submit" id="btn">Quiero participar</button>
       <p class="msg" id="msg" role="alert"></p>
     </form>
@@ -215,6 +218,7 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
       <li>Comenta la publicación del concurso y etiqueta a la persona con quien te gustaría compartir esta experiencia.</li>
     </ol>
     <p class="note">Solo se permitirá un comentario por participante. No se aceptarán etiquetas de famosos, marcas o cuentas ficticias. Se verificará el cumplimiento de todos los requisitos para validar al ganador.</p>
+    <p class="note">Válido solo para personas que asistan a la FitVen 2026 y estén registradas en nuestra base de datos. Premio: hospedaje todo incluido para 2 personas, 2 noches, con traslados desde Caracas. Fechas sujetas a disponibilidad.</p>
     <a class="btn btn-gold" id="post" href="#" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/></svg>
       Ir a la publicación
@@ -247,7 +251,7 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
 /* =================== CONFIGURACIÓN =================== */
 const CONFIG = {
   FORM_ID: "1FAIpQLSeOs8v529vV1lYPl-lePIFLhh6qnZGBVatKdOPNO4EvcKm61Q",                                   // ID del Google Form (entre /d/e/ y /viewform)
-  ENTRY: { nombre: "entry.816224733", telefono: "entry.411879700", correo: "entry.14543412", ciudad: "entry.1667148342" },
+  ENTRY: { nombre: "entry.816224733", telefono: "entry.411879700", correo: "entry.14543412", ciudad: "entry.1667148342", instagram: "" },
   POST_URL: "",                                  // publicación del sorteo
   AGUAMIEL_URL: "https://www.instagram.com/glamping.aguamiel/",
   WISE_URL: "https://www.instagram.com/"         // Instagram de Wais Digital
@@ -297,8 +301,8 @@ f.addEventListener('submit', e => {
     g.method = 'POST'; g.target = 'gf';
     g.action = 'https://docs.google.com/forms/d/e/' + CONFIG.FORM_ID + '/formResponse';
     const val = k => f.elements[k].value.trim();
-    const data = { nombre: val('nombre') + ' ' + val('apellido'), telefono: val('telefono'), correo: val('correo'), ciudad: val('ciudad') };
-    for (const k in CONFIG.ENTRY) { const i = document.createElement('input'); i.type='hidden'; i.name=CONFIG.ENTRY[k]; i.value=data[k]; g.appendChild(i); }
+    const data = { nombre: val('nombre') + ' ' + val('apellido'), telefono: val('telefono'), correo: val('correo'), ciudad: val('ciudad'), instagram: '@' + val('instagram').replace(/^@+/, '') };
+    for (const k in CONFIG.ENTRY) { if (!CONFIG.ENTRY[k]) continue; const i = document.createElement('input'); i.type='hidden'; i.name=CONFIG.ENTRY[k]; i.value=data[k]; g.appendChild(i); }
     document.body.appendChild(g); g.submit(); g.remove();
   }
   setTimeout(() => { $('card').classList.add('sent'); $('ig').scrollIntoView({behavior:'smooth', block:'start'}); }, 900);
