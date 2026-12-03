@@ -131,6 +131,20 @@ input.err{border-color:#C0453A}
 .post-foot .more{color:#737373;margin-top:4px}
 
 /* ---------- FOOTER ---------- */
+.terms{background:#FAEEDA;padding:44px 16px 0;color:#263266}
+.terms-in{max-width:500px;margin:0 auto}
+.terms .kick{display:block;text-align:center;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);font-weight:600}
+.terms h2{font-size:clamp(30px,7.6vw,38px);line-height:1.08;text-align:center;margin:6px 0 20px;color:#263266}
+.t-card{background:#fff;border:1px solid rgba(38,50,102,.1);border-radius:20px;padding:22px 20px;margin-bottom:14px;box-shadow:0 14px 30px -24px rgba(38,50,102,.5)}
+.t-card h3{font-size:17px;font-weight:700;margin:0 0 4px;line-height:1.25}
+.t-card .prize{display:inline-block;background:rgba(249,184,71,.22);color:#6B4A14;font-size:13.5px;font-weight:600;border-radius:10px;padding:7px 10px;margin:8px 0 14px;line-height:1.35}
+.t-card h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 10px}
+.t-card ol{margin:0;padding:0;list-style:none;counter-reset:s}
+.t-card li{counter-increment:s;position:relative;padding-left:34px;font-size:14.5px;line-height:1.5;margin-bottom:12px}
+.t-card li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#263266;color:#FAEEDA;font-size:12px;font-weight:700;display:grid;place-items:center}
+.t-card .acc{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.t-card .acc a{font-size:13px;font-weight:600;color:#263266;background:#FAEEDA;border-radius:999px;padding:5px 11px;text-decoration:none}
+.t-card .note{font-size:12.5px;line-height:1.55;color:#5A5F78;border-top:1px dashed rgba(38,50,102,.18);padding-top:12px;margin:4px 0 0}
 footer{display:flex;flex-direction:column;align-items:center;gap:12px;background:#FAEEDA;padding:44px 16px calc(40px + env(safe-area-inset-bottom));font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5A5F78}
 footer a{display:block;transition:opacity .2s}
 footer a:hover{opacity:.75}
@@ -222,6 +236,28 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
         <div class="more">Ver perfil en Instagram →</div>
       </div>
     </a>
+  </div>
+</section>
+
+<section class="terms" id="condiciones">
+  <div class="terms-in rv">
+    <span class="kick">Bases</span>
+    <h2 class="display">Condiciones de los sorteos</h2>
+    <article class="t-card">
+      <h3>Sorteo Hotel &amp; Club de Montaña Aguamiel</h3>
+      <span class="prize">¡Gana un hospedaje todo incluido para 2 personas!</span>
+      <h4>¿Cómo participar?</h4>
+      <ol>
+        <li>Sigue nuestras cuentas en Instagram y TikTok:
+          <span class="acc"><a href="https://www.instagram.com/clubdemontana.aguamiel/" target="_blank" rel="noopener">@clubdemontana.aguamiel</a><a href="https://www.instagram.com/glamping.aguamiel/" target="_blank" rel="noopener">@glamping.aguamiel</a></span></li>
+        <li>Comenta la publicación del concurso y etiqueta a la persona con quien te gustaría compartir esta experiencia.</li>
+      </ol>
+      <p class="note">Solo se permitirá un comentario por participante. No se aceptarán etiquetas de famosos, marcas o cuentas ficticias. Se verificará el cumplimiento de todos los requisitos para validar al ganador.</p>
+    </article>
+    <article class="t-card">
+      <h3>Sorteo Páramos Mágicos de Capacho</h3>
+      <span class="prize">¡Gana una experiencia todo incluido en los Páramos Mágicos de Capacho!</span>
+    </article>
   </div>
 </section>
 
