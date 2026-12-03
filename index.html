@@ -113,7 +113,7 @@ input.err{border-color:#C0453A}
 .ig-box h2{font-size:clamp(30px,7.6vw,38px);line-height:1.08}
 .ig-box h2 em{font-style:normal;color:var(--gold)}
 .ig-box p{color:#D7DAEA;font-size:14.5px;margin:10px auto 20px;max-width:34ch}
-.btn-gold{background:var(--gold);color:#263266;display:flex;align-items:center;justify-content:center;gap:10px;animation:pulse 2.4s ease-in-out infinite}
+.btn-gold{background:var(--gold);color:#263266;display:flex;align-items:center;justify-content:center;gap:10px}
 .btn-gold svg{width:20px;height:20px}
 @keyframes pulse{0%,100%{box-shadow:0 10px 26px -10px rgba(249,184,71,.7),0 0 0 0 rgba(249,184,71,.45)}50%{box-shadow:0 10px 26px -10px rgba(249,184,71,.7),0 0 0 10px rgba(249,184,71,0)}}
 .post{display:block;margin-top:22px;background:#fff;box-shadow:0 10px 30px -14px rgba(38,50,102,.35);border-radius:16px;overflow:hidden;text-decoration:none;color:#262626;text-align:left;transition:transform .2s}
@@ -139,6 +139,9 @@ input.err{border-color:#C0453A}
 .acc a{font-size:13px;font-weight:600;color:var(--gold);border:1px solid rgba(249,184,71,.45);border-radius:999px;padding:5px 11px;text-decoration:none}
 .valid{background:rgba(249,184,71,.14);border:1px solid rgba(249,184,71,.6);border-radius:16px;padding:16px;margin:0 0 20px;font-size:17px;font-weight:600;line-height:1.45;color:var(--cream);text-align:center}
 .valid b{color:var(--gold)}
+.valid{animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{0%,100%{border-color:rgba(249,184,71,.6);box-shadow:0 0 0 0 rgba(249,184,71,0)}50%{border-color:rgba(249,184,71,1);box-shadow:0 0 18px 2px rgba(249,184,71,.45);background:rgba(249,184,71,.24)}}
+@media (prefers-reduced-motion:reduce){.valid{animation:none}}
 .valid small{display:block;margin-top:6px;font-size:12.5px;font-weight:400;color:#B9BDD6}
 .ig-box .note{text-align:left;font-size:12.5px;line-height:1.55;color:#B9BDD6;border-top:1px dashed rgba(250,238,218,.22);padding-top:12px;margin:2px 0 20px;max-width:none}
 footer{display:flex;flex-direction:column;align-items:center;gap:12px;background:#FAEEDA;padding:44px 16px calc(40px + env(safe-area-inset-bottom));font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5A5F78}
