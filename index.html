@@ -120,8 +120,8 @@ input.err{border-color:#C0453A}
 .post:hover{transform:translateY(-2px)}
 .post-top{display:flex;align-items:center;gap:10px;padding:10px 12px}
 .avatar{width:34px;height:34px;border-radius:50%;padding:2px;background:linear-gradient(45deg,#F9B847,#E1306C,#833AB4);flex:none}
-.avatar span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#263266;border:2px solid #fff}
-.avatar img{width:70%}
+.avatar span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#183427;border:2px solid #fff;overflow:hidden}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover}
 .post-top b{font-size:13.5px;font-weight:600;display:block;line-height:1.2}
 .post-top small{font-size:11.5px;color:#737373}
 .post-top .follow{margin-left:auto;font-size:13px;font-weight:600;color:#0095F6}
@@ -144,10 +144,10 @@ input.err{border-color:#C0453A}
 @media (prefers-reduced-motion:reduce){.valid{animation:none}}
 .valid small{display:block;margin-top:6px;font-size:12.5px;font-weight:400;color:#B9BDD6}
 .ig-box .note{text-align:left;font-size:12.5px;line-height:1.55;color:#B9BDD6;border-top:1px dashed rgba(250,238,218,.22);padding-top:12px;margin:2px 0 20px;max-width:none}
-footer{display:flex;flex-direction:column;align-items:center;gap:12px;background:#FAEEDA;padding:44px 16px calc(40px + env(safe-area-inset-bottom));font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5A5F78}
+footer{display:flex;flex-direction:column;align-items:center;gap:14px;background:#FAEEDA;padding:44px 16px calc(40px + env(safe-area-inset-bottom));font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5A5F78}
 footer a{display:block;transition:opacity .2s}
 footer a:hover{opacity:.75}
-footer img{height:26px;width:auto;opacity:.92}
+footer img{height:44px;width:auto}
 footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opacity:.6;margin-bottom:8px}
 
 @media (prefers-reduced-motion:reduce){
@@ -230,7 +230,7 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
     </a>
     <a class="post" id="reelcard" href="https://www.instagram.com/reels/DgiUQBuzNea/" target="_blank" rel="noopener">
       <div class="post-top">
-        <div class="avatar"><span><img src="logo.webp" alt=""></span></div>
+        <div class="avatar"><span><img src="avatar.webp" alt=""></span></div>
         <div><b>glamping.aguamiel</b><small>Capacho, Táchira</small></div>
         <span class="follow">Seguir</span>
       </div>
@@ -248,7 +248,7 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
   </div>
 </section>
 
-<footer><span>Diseñado por</span><a id="wise" href="#" target="_blank" rel="noopener" aria-label="Instagram de Wais Digital"><img src="wais-navy.webp" alt="Wais"></a></footer>
+<footer><span>Developed by</span><a id="wise" href="#" target="_blank" rel="noopener" aria-label="Instagram de Wais Digital"><img src="wais-color.webp" alt="Wais · marketing inteligente"></a></footer>
 
 <iframe name="gf" style="display:none" title="envío"></iframe>
 
@@ -259,7 +259,7 @@ const CONFIG = {
   ENTRY: { nombre: "entry.816224733", telefono: "entry.411879700", correo: "entry.14543412", ciudad: "entry.1667148342", instagram: "" },
   POST_URL: "https://www.instagram.com/reels/DgiUQBuzNea/",                                  // publicación del sorteo
   AGUAMIEL_URL: "https://www.instagram.com/glamping.aguamiel/",
-  WISE_URL: "https://www.instagram.com/"         // Instagram de Wais Digital
+  WISE_URL: "https://www.instagram.com/waisdigital/"         // Instagram de Wais Digital
 };
 /* ===================================================== */
 const $ = id => document.getElementById(id);
