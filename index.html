@@ -228,23 +228,6 @@ footer::before{content:"";width:40px;height:1px;background:var(--gold-deep);opac
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/></svg>
       Ir a la publicación
     </a>
-    <a class="post" id="profile" href="#" target="_blank" rel="noopener">
-      <div class="post-top">
-        <div class="avatar"><span><img src="logo.webp" alt=""></span></div>
-        <div><b>glamping.aguamiel</b><small>Capacho, Táchira</small></div>
-        <span class="follow">Seguir</span>
-      </div>
-      <img class="shot" src="post.webp" alt="Publicación de Aguamiel: Siente la montaña" loading="lazy">
-      <div class="post-foot">
-        <div class="icons">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4v5h-5"/></svg>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 3 11 14M22 3l-7 19-4-8-8-4z"/></svg>
-        </div>
-        <b>glamping.aguamiel</b> Siente la montaña ✦ Fuego, agua, tierra y aire.
-        <div class="more">Ver perfil en Instagram →</div>
-      </div>
-    </a>
   </div>
 </section>
 
@@ -263,7 +246,7 @@ const CONFIG = {
 };
 /* ===================================================== */
 const $ = id => document.getElementById(id);
-$('logo').href = $('profile').href = CONFIG.AGUAMIEL_URL;
+$('logo').href = CONFIG.AGUAMIEL_URL;
 $('post').href = CONFIG.POST_URL || CONFIG.AGUAMIEL_URL;
 $('wise').href = CONFIG.WISE_URL;
 
